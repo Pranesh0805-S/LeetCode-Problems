@@ -114,5 +114,6 @@
   "maximum-subarray-with-equal-products": "Easy",
   "smallest-unique-subarray": "Hard",
   "stone-removal-game": "Easy",
-  "maximum-number-of-items-from-sale-i": "Medium"
+  "maximum-number-of-items-from-sale-i": "Medium",
+  "maximum-number-of-items-from-sale-ii": "Medium"
 }
